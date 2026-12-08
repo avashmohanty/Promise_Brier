@@ -4,8 +4,6 @@ Score how reliable each person's, team's or vendor's date promises actually are,
 
 ![Calibration chart comparing stated confidence to actual hit rate for three sources: one sits well below the perfect-calibration diagonal, one tracks it, one sits above it.](assets/sample_output.png)
 
-![Social card for promise-brier: calibration chart with the measured result that a stated 80% average delivered 56% for the overconfident source.](assets/linkedin_card.png)
-
 ## Problem
 - A date promise ("we'll deliver by the 15th, 90% sure") is recorded once and never checked against what happened.
 - Trust in a vendor or team is gut feel. There is no number to put in a steering deck, and no way to tell an overconfident source from a sandbagger.
